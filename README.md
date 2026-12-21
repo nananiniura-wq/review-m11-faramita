@@ -63,4 +63,4 @@ Contoh jika error:
 ## 9. Sumber
 
 1. Abdillah, W. F., Premana, A., & Bhakti, R. M. H. (2021). Analisis sentimen penanganan COVID-19 dengan Support Vector Machine: Evaluasi leksikon dan metode ekstraksi fitur. Jurnal Ilmiah Intech: Information Technology Journal of UMUS, 3(2), 160–170.http://jurnal.umus.ac.id/index.php/intech
-2. Repositori PlantVillage Dataset: https://github.com/onpilot/sentimen-bahasa/tree/master/dataset/txt
+2. Repositori Bahasa Dataset: https://github.com/onpilot/sentimen-bahasa/tree/master/dataset/txt
